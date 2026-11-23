@@ -1,3 +1,5 @@
+Карта папки, текущие процессы и правила - `INDEX.md` (локальный, не в git). Читать первым.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 # This is NOT the Next.js you know

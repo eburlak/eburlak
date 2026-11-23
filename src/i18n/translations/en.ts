@@ -25,12 +25,12 @@ const en = {
     availability: 'Open to new opportunities',
     verified: 'verified',
     about: [
-      'JavaScript developer with {years, plural, one {# year} other {# years}} of experience, mostly frontend on React and TypeScript. Since 2022 doing product work at edna, a SaaS company in digital communications.',
-      'Sole frontend developer on Chatflow, a SaaS for analysing how sales and support staff talk to customers, built the entire frontend from scratch. On chat-center, a contact-centre platform, I rewrite the legacy code of an eight-year-old codebase - class components to function components, SCSS to styled-components, around 80% done. The mobile version I built single-handedly, from scratch.',
-      'I contribute to the shared component library used by frontend developers from other teams across the company, and do code reviews, technical interviews and mentoring.',
-      'A separate specialty is data visualisation, with four years on exchange charts and technical-analysis tooling.',
-      'I do open source - TypeScript libraries on npm with no dependencies and no framework lock-in. The main one is my own charting library, maintained since 2018. There are also input masks, toast notifications and tooltips.',
-      'On Node.js, custom bots for Chatflow and pet projects built with AI agents, an auth service (Fastify, PostgreSQL, JWT) and a RAG service (Ollama, pgvector).',
+      'Senior Frontend Developer with {years, plural, one {# year} other {# years}} in commercial development: React and TypeScript, plus Node.js services and bots. Since 2022 doing product work at edna, a SaaS company in digital communications.',
+      'Author of open source TypeScript libraries on npm - no dependencies, no framework lock-in. The main one is my own charting library, maintained since 2018: combined, radar, pie, doughnut and funnel charts on a shared rendering core. Also input masks, toast notifications and tooltips.',
+      'At edna I was the sole frontend developer on a new product and built its entire frontend from scratch. On the main product, a contact-centre platform, I moved around 80% of an eight-year-old codebase to function components and styled-components without pausing feature work, built the mobile version from scratch and optimised performance: bundle size, rendering, list virtualisation.',
+      'On Node.js - WhatsApp and VK Max bots exchanging messages through Apache Pulsar queues. I reverse-engineered the WebSocket protocol of the VK Max web client and wrote my own connection, through which the messenger is integrated into the product.',
+      'A separate specialty is data visualisation: four years on exchange charts and technical-analysis tooling.',
+      'I develop the shared component library used by other teams across the company, review code, run technical interviews and mentor. I use AI agents in daily work - for interface prototypes and automating routine.',
     ],
   },
   stack: {
