@@ -30,7 +30,8 @@ const en = {
       'At edna I was the sole frontend developer on a new product and built its entire frontend from scratch. On the main product, a contact-centre platform, I moved around 80% of an eight-year-old codebase to function components and styled-components without pausing feature work, built the mobile version from scratch and optimised performance: bundle size, rendering, list virtualisation.',
       'On Node.js - WhatsApp and VK Max bots exchanging messages through Apache Pulsar queues. I reverse-engineered the WebSocket protocol of the VK Max web client and wrote my own connection, through which the messenger is integrated into the product.',
       'A separate specialty is data visualisation: four years on exchange charts and technical-analysis tooling.',
-      'I develop the shared component library used by other teams across the company, review code, run technical interviews and mentor. I use AI agents in daily work - for interface prototypes and automating routine.',
+      'I develop the shared component library used by other teams, review code, run technical interviews and mentor developers. I use Claude Code and Codex daily for refactoring, testing and prototyping interfaces.',
+      'I maintain <nextStarter>my own Next.js starter</nextStarter> for new projects. I built brag, a local Ollama RAG service with queued document indexing and streamed responses. My job-search bot uses Ollama to assess vacancies and draft cover letters from verified facts. The bot validates model responses against a JSON schema.',
     ],
   },
   stack: {
@@ -56,6 +57,8 @@ const en = {
         'Built the mobile version of the interface from scratch on my own and took part in the full interface redesign.',
         'Helped introduce testing, the project had none and now every new piece of code is covered with Jest and @testing-library/react.',
         'I put together screen designs for chat-center features with AI agents (a prototype from the spec on design-system tokens, then the layout moved into Figma).',
+        'I configure AI agents with project rules, custom skills and MCP servers. I automated merging dependency vulnerability reports in the wiki.',
+        'I explored approaches for a customer chat assistant and built a RAG prototype in Node.js and TypeScript using bge-m3 embeddings, PostgreSQL with pgvector and DeepSeek responses. I tested document upload and grounded answers, and assessed prompt injection risks and the limits of PDF text extraction.',
         'I take part in estimation and grooming, work through requirements with the analyst and the team before a task enters the sprint, shape the spec from the frontend side and write spikes where the implementation is not obvious.',
         'I contribute to the internal component library used by frontend developers from other teams, ran around 10 technical interviews and mentored a colleague from junior to middle.',
       ],
