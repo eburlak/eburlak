@@ -31,7 +31,7 @@ const en = {
       'On Node.js - WhatsApp and VK Max bots exchanging messages through Apache Pulsar queues. I reverse-engineered the WebSocket protocol of the VK Max web client and wrote my own connection, through which the messenger is integrated into the product.',
       'A separate specialty is data visualisation: four years on exchange charts and technical-analysis tooling.',
       'I develop the shared component library used by other teams, review code, run technical interviews and mentor developers. I use Claude Code and Codex daily for refactoring, testing and prototyping interfaces.',
-      'I maintain <nextStarter>my own Next.js starter</nextStarter> for new projects. I built brag, a local Ollama RAG service with queued document indexing and streamed responses. My job-search bot uses Ollama to assess vacancies and draft cover letters from verified facts. The bot validates model responses against a JSON schema.',
+      'I maintain <nextStarter>my own Next.js starter</nextStarter> for new projects. I built my own RAG service implementation on a local Ollama with queued document indexing and streamed responses. My job-search bot uses Ollama to assess vacancies and draft cover letters from verified facts. The bot validates model responses against a JSON schema.',
     ],
   },
   stack: {
