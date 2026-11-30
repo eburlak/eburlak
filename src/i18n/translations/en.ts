@@ -7,6 +7,8 @@ const en = {
     stack: 'Stack',
     experience: 'Experience',
     packages: 'Packages',
+    cv: 'CV',
+    cvDownload: 'Download CV as PDF',
   },
   section: {
     about: 'About',

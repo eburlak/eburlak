@@ -1,8 +1,10 @@
 'use client';
 
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import React from 'react';
 
+import DownloadIcon from '@/assets/icons/download.svg';
+import Icon from '@/components/Icon';
 import LocaleSwitcher from '@/components/LocaleSwitcher';
 import ThemeToggle from '@/components/ThemeToggle';
 import { useActiveSection } from '@/hooks';
@@ -21,6 +23,7 @@ const navSectionIds = navItems.map((item) => item.id);
 const Header = () => {
   const t = useTranslations('nav');
   const tProfile = useTranslations('profile');
+  const locale = useLocale();
   const [scrolled, setScrolled] = React.useState(false);
   const activeId = useActiveSection(navSectionIds);
 
@@ -49,6 +52,16 @@ const Header = () => {
               </S.Link>
             ))}
           </S.Nav>
+
+          <S.Download
+            href={`/cv/Burlak_Evgeniy_CV_${locale}.pdf`}
+            download
+            aria-label={t('cvDownload')}
+            title={t('cvDownload')}
+          >
+            <Icon as={DownloadIcon} />
+            <S.DownloadLabel>{t('cv')}</S.DownloadLabel>
+          </S.Download>
 
           <LocaleSwitcher />
           <ThemeToggle />

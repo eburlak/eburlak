@@ -1,7 +1,8 @@
 import NextLink from 'next/link';
 import styled, { keyframes } from 'styled-components';
 
-import { dashedEdge, screenLineAfter } from '@/styles/mixins';
+import { duration, easing } from '@/styles/animations';
+import { dashedEdge, screenLineAfter, visuallyHidden } from '@/styles/mixins';
 import { font, layout, media } from '@/styles/theme';
 import { hexToRgba } from '@/utils/color';
 
@@ -89,5 +90,50 @@ export const Link = styled(NextLink)`
   &:hover,
   &[data-active='true'] {
     color: ${({ theme }) => theme.colors.foreground};
+  }
+`;
+
+export const Download = styled.a`
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 12px;
+  border: ${dashedEdge};
+  border-radius: 9999px;
+  font-family: ${font.mono};
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: ${({ theme }) => theme.colors.mutedForeground};
+  transition:
+    color ${duration.fast}ms ease,
+    scale ${duration.base}ms ${easing.spring};
+
+  &:hover {
+    color: ${({ theme }) => theme.colors.foreground};
+    scale: 1.06;
+  }
+
+  &:active {
+    scale: 0.94;
+  }
+
+  svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  ${media.small} {
+    width: 34px;
+    padding: 0;
+    justify-content: center;
+  }
+`;
+
+export const DownloadLabel = styled.span`
+  ${media.small} {
+    ${visuallyHidden}
   }
 `;

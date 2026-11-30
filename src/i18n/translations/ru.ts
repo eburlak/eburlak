@@ -7,6 +7,8 @@ const ru = {
     stack: 'Стек',
     experience: 'Опыт',
     packages: 'Пакеты',
+    cv: 'Резюме',
+    cvDownload: 'Скачать резюме в PDF',
   },
   section: {
     about: 'Обо мне',
