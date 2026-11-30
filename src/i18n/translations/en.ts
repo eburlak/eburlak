@@ -30,8 +30,8 @@ const en = {
       'At edna I was the sole frontend developer on a new product and built its entire frontend from scratch. On the main product, a contact-centre platform, I moved around 80% of an eight-year-old codebase to function components and styled-components without pausing feature work, built the mobile version from scratch and optimised performance: bundle size, rendering, list virtualisation.',
       'On Node.js - WhatsApp and VK Max bots exchanging messages through Apache Pulsar queues. I reverse-engineered the WebSocket protocol of the VK Max web client and wrote my own connection, through which the messenger is integrated into the product.',
       'A separate specialty is data visualisation: four years on exchange charts and technical-analysis tooling.',
-      'I develop the shared component library used by other teams, review code, run technical interviews and mentor developers. I use Claude Code and Codex daily for refactoring, testing and prototyping interfaces.',
-      'I maintain <nextStarter>my own Next.js starter</nextStarter> for new projects. I built my own RAG service implementation on a local Ollama with queued document indexing and streamed responses. My job-search bot uses Ollama to assess vacancies and draft cover letters from verified facts. The bot validates model responses against a JSON schema.',
+      'I develop the shared component library used by other teams, review code, run technical interviews and mentor developers. I use AI agents (Claude Code, Codex) daily for refactoring, testing and prototyping interfaces.',
+      'I maintain <nextStarter>my own Next.js starter</nextStarter> for new projects. Together with AI agents I built my own RAG service implementation on a local Ollama with queued document indexing and streamed responses. My job-search bot uses Ollama to assess vacancies and draft cover letters from verified facts. The bot validates model responses against a JSON schema.',
     ],
   },
   stack: {
@@ -48,19 +48,21 @@ const en = {
     edna: {
       title: 'Senior Frontend Developer',
       points: [
-        'On Chatflow, a SaaS for analysing how sales and support staff talk to customers, I designed and built the whole product frontend from scratch - the only frontend developer in a team of three.',
+        'On a new product, a SaaS for monitoring and analysing how managers and salespeople talk to customers, I designed and built the whole product frontend from scratch - the only frontend developer in a team of three.',
         'Messaging channels (WhatsApp, Telegram, VK Max), conversation history, supervisor monitoring, and access control across three roles.',
-        'Customer-facing bots for WhatsApp and VK Max on Node.js, talking to the backend over REST and WebSocket and exchanging messages through Apache Pulsar queues.',
+        'User-account bots for WhatsApp and VK Max on Node.js, exchanging messages through Apache Pulsar queues.',
+        'Talked to the backend over REST and WebSocket.',
         'Reverse-engineered the VK Max web client: intercepted and analysed its WebSocket traffic, worked out the messaging protocol, built a prototype and then my own connector that integrated VK Max into the product.',
         'Reverse-engineered a third-party WhatsApp library to work out how it operates under the hood and which gateways it relies on.',
-        'On chat-center, a contact-centre platform, I moved around 80% of an eight-year-old codebase from class to function components and from SCSS to styled-components, without pausing product work.',
+        'On the main product, a contact-centre platform, I moved around 80% of an eight-year-old codebase from class to function components and from SCSS to styled-components, without pausing product work.',
         'Built the mobile version of the interface from scratch on my own and took part in the full interface redesign.',
+        'Optimised performance: chunks and bundle size, rendering, list virtualisation.',
         'Helped introduce testing, the project had none and now every new piece of code is covered with Jest and @testing-library/react.',
-        'I put together screen designs for chat-center features with AI agents (a prototype from the spec on design-system tokens, then the layout moved into Figma).',
+        'I put together screen designs for main product features with AI agents (a prototype from the spec on design-system tokens, then the layout moved into Figma).',
         'I configure AI agents with project rules, custom skills and MCP servers. I automated merging dependency vulnerability reports in the wiki.',
-        'I explored approaches for a customer chat assistant and built a RAG prototype in Node.js and TypeScript using bge-m3 embeddings, PostgreSQL with pgvector and DeepSeek responses. I tested document upload and grounded answers, and assessed prompt injection risks and the limits of PDF text extraction.',
+        'I explored approaches for a customer chat assistant and built a RAG prototype with an AI agent in Node.js and TypeScript using bge-m3 embeddings, PostgreSQL with pgvector and DeepSeek responses. I tested document upload and grounded answers, and assessed prompt injection risks and the limits of PDF text extraction.',
         'I take part in estimation and grooming, work through requirements with the analyst and the team before a task enters the sprint, shape the spec from the frontend side and write spikes where the implementation is not obvious.',
-        'I contribute to the internal component library used by frontend developers from other teams, ran around 10 technical interviews and mentored a colleague from junior to middle.',
+        'I develop the internal component library used by frontend developers from other teams, ran around 10 technical interviews and mentored a colleague from junior to middle.',
       ],
     },
     sobix: {
@@ -98,7 +100,7 @@ const en = {
     source: 'Source',
     empty: 'n/a',
     burlak:
-      'My main personal project, maintained since 2018. A TypeScript charting library written from scratch, with no graphics libraries among its dependencies.\nCombined, radar, pie and donut charts and a funnel - on a shared rendering core with one settings system.\nUtilities in the package for HTTP requests, dates, cookies, an event emitter, DOM and URL.',
+      'My main personal project, maintained since 2018. A TypeScript charting library written from scratch, with no graphics libraries among its dependencies.\nCombined, radar, pie, doughnut and funnel charts - on a shared rendering core with one settings system.\nUtilities in the package for HTTP requests, dates, cookies, an event emitter, DOM and URL.',
     maskit:
       'Input masks, declarative mask syntax, wiring through data attributes, lifecycle callbacks and cyrillic support.',
     notificit:

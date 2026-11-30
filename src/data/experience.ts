@@ -47,6 +47,7 @@ export const experiences: Experience[] = [
         skills: [
           'JavaScript',
           'React',
+          'Canvas',
           'Sass',
           'Electron',
           'Cordova',
@@ -63,7 +64,7 @@ export const experiences: Experience[] = [
         key: 'bestartdesign',
         start: '2014',
         end: '2018',
-        skills: ['JavaScript', 'Vue', 'jQuery', 'Less', 'PHP', 'MySQL'],
+        skills: ['JavaScript', 'Vue', 'jQuery', 'Less', 'PHP', 'MySQL', 'WordPress'],
       },
     ],
   },

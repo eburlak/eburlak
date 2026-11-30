@@ -3,6 +3,7 @@ import DockerIcon from '@/assets/icons/docker.svg';
 import ElectronIcon from '@/assets/icons/electron.svg';
 import FigmaIcon from '@/assets/icons/figma.svg';
 import GitIcon from '@/assets/icons/git.svg';
+import Html5Icon from '@/assets/icons/html5.svg';
 import JavascriptIcon from '@/assets/icons/javascript.svg';
 import JestIcon from '@/assets/icons/jest.svg';
 import LessIcon from '@/assets/icons/less.svg';
@@ -73,6 +74,12 @@ export const stack: StackGroup[] = [
         brand: '#764abc',
       },
       { name: 'Next.js', icon: NextjsIcon, href: 'https://nextjs.org' },
+      {
+        name: 'Canvas',
+        icon: Html5Icon,
+        href: 'https://developer.mozilla.org/docs/Web/API/Canvas_API',
+        brand: '#e34f26',
+      },
       {
         name: 'styled-components',
         icon: StyledComponentsIcon,
