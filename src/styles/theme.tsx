@@ -218,6 +218,7 @@ export const layout = {
 
 export const media = {
   small: '@media (max-width: 639px)',
+  medium: '@media (max-width: 767px)',
 };
 
 const build = (colors: typeof light, shadow: string) => ({

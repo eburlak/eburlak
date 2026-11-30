@@ -64,6 +64,7 @@ export const Brand = styled(NextLink)`
   font-size: 14px;
   font-weight: 600;
   letter-spacing: -0.02em;
+  white-space: nowrap;
 `;
 
 export const Actions = styled.div`
@@ -84,6 +85,7 @@ export const Nav = styled.nav`
 
 export const Link = styled(NextLink)`
   font-size: 14px;
+  white-space: nowrap;
   color: ${({ theme }) => theme.colors.mutedForeground};
   transition: color 150ms ease;
 
@@ -125,7 +127,7 @@ export const Download = styled.a`
     height: 14px;
   }
 
-  ${media.small} {
+  ${media.medium} {
     width: 34px;
     padding: 0;
     justify-content: center;
@@ -133,7 +135,7 @@ export const Download = styled.a`
 `;
 
 export const DownloadLabel = styled.span`
-  ${media.small} {
+  ${media.medium} {
     ${visuallyHidden}
   }
 `;
