@@ -1,3 +1,4 @@
+import ClaudeIcon from '@/assets/icons/claude.svg';
 import CordovaIcon from '@/assets/icons/cordova.svg';
 import DockerIcon from '@/assets/icons/docker.svg';
 import ElectronIcon from '@/assets/icons/electron.svg';
@@ -7,9 +8,12 @@ import Html5Icon from '@/assets/icons/html5.svg';
 import JavascriptIcon from '@/assets/icons/javascript.svg';
 import JestIcon from '@/assets/icons/jest.svg';
 import LessIcon from '@/assets/icons/less.svg';
+import McpIcon from '@/assets/icons/mcp.svg';
 import NextjsIcon from '@/assets/icons/nextjs.svg';
 import PlaywrightIcon from '@/assets/icons/playwright.svg';
 import NodejsIcon from '@/assets/icons/nodejs.svg';
+import OllamaIcon from '@/assets/icons/ollama.svg';
+import OpenaiIcon from '@/assets/icons/openai.svg';
 import ReactIcon from '@/assets/icons/react.svg';
 import ReduxIcon from '@/assets/icons/redux.svg';
 import SassIcon from '@/assets/icons/sass.svg';
@@ -190,6 +194,20 @@ export const stack: StackGroup[] = [
         href: 'https://swagger.io',
         brand: '#85ea2d',
       },
+    ],
+  },
+  {
+    key: 'ai',
+    items: [
+      {
+        name: 'Claude Code',
+        icon: ClaudeIcon,
+        href: 'https://www.anthropic.com/claude-code',
+        brand: '#d97757',
+      },
+      { name: 'Codex', icon: OpenaiIcon, href: 'https://openai.com/codex' },
+      { name: 'MCP', icon: McpIcon, href: 'https://modelcontextprotocol.io' },
+      { name: 'Ollama', icon: OllamaIcon, href: 'https://ollama.com' },
     ],
   },
 ];
