@@ -34,6 +34,7 @@ const en = {
       'A separate specialty is data visualisation: four years on exchange charts and technical-analysis tooling.',
       'I develop the shared component library used by other teams, review code, run technical interviews and mentor developers. I use AI agents (Claude Code, Codex) daily for refactoring, testing and prototyping interfaces.',
       'I maintain <nextStarter>my own Next.js starter</nextStarter> for new projects. Together with AI agents I built my own RAG service implementation on a local Ollama with queued document indexing and streamed responses. My job-search bot uses Ollama to assess vacancies and draft cover letters from verified facts.',
+      'I am actively learning backend development on Node.js (NestJS, PostgreSQL, Docker) to grow into a fullstack developer.',
     ],
   },
   stack: {
