@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3200&pause=900&color=61DAFB&center=true&vCenter=true&width=640&height=48&lines=Hi%2C+I'm+Evgeniy+Burlak+%F0%9F%91%8B;Senior+Frontend+Developer;React+%C2%B7+TypeScript+%C2%B7+Redux+%C2%B7+Node.js;Charts+and+data+visualisation" alt="Hi, I'm Evgeniy Burlak" />
 
-**Senior Frontend Developer** · Simferopol · remote only
+**Senior Frontend Developer** · Russia · remote only, UTC+3
 
 [![Site](https://img.shields.io/badge/eburlak.vercel.app-000?style=flat-square&logo=vercel&logoColor=white)](https://eburlak.vercel.app)
 [![npm](https://img.shields.io/badge/npm-~eburlak-cb3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~eburlak)

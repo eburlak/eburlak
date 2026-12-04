@@ -38,11 +38,7 @@ const Profile = () => {
           {t('jobTitle')} {tCommon('at')} <strong>{profile.company}</strong>
         </S.JobTitle>
 
-        <S.Location
-          href={profile.locationLink}
-          target="_blank"
-          rel="noreferrer noopener"
-        >
+        <S.Location>
           <Icon as={LocationIcon} />
           {t('location')}
         </S.Location>

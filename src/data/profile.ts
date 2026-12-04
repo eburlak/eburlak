@@ -14,7 +14,6 @@ export const profile = {
   username: 'eburlak',
   company: 'edna',
   companyUrl: 'https://edna.ru',
-  locationLink: 'https://yandex.ru/maps/146/simferopol/',
   avatar: '/me.jpg',
   email,
   available: true,

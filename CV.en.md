@@ -1,7 +1,7 @@
 # Evgeniy Burlak
 
 **Senior Frontend Developer (React, TypeScript, Node.js)**
-Simferopol · remote only
+Russia · remote only, UTC+3
 
 - phone: +7 978 810-67-42
 - email: [eugeneburlak@yandex.ru](mailto:eugeneburlak@yandex.ru)

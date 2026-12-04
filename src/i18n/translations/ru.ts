@@ -22,7 +22,7 @@ const ru = {
     name: 'Евгений Бурлак',
     firstName: 'Евгений',
     lastName: 'Бурлак',
-    location: 'Симферополь · только удалённо',
+    location: 'Россия · только удалённо, МСК',
     jobTitle: 'Senior Frontend-разработчик',
     availability: 'Открыт к предложениям',
     verified: 'подтверждён',

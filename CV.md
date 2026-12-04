@@ -1,7 +1,7 @@
 # Евгений Бурлак
 
 **Senior Frontend-разработчик (React, TypeScript, Node.js)**
-Симферополь · только удалённая работа
+Россия · только удалённая работа, МСК
 
 - телефон: +7 978 810-67-42
 - email: [eugeneburlak@yandex.ru](mailto:eugeneburlak@yandex.ru)

@@ -61,18 +61,13 @@ export const JobTitle = styled.p`
   }
 `;
 
-export const Location = styled.a`
+export const Location = styled.p`
   display: flex;
   align-items: center;
   gap: 4px;
   width: fit-content;
   font-size: 14px;
   color: ${({ theme }) => theme.colors.mutedForeground};
-  transition: color 150ms ease;
-
-  &:hover {
-    color: ${({ theme }) => theme.colors.foreground};
-  }
 
   svg {
     width: 14px;
