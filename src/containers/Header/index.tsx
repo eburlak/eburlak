@@ -54,7 +54,7 @@ const Header = () => {
           </S.Nav>
 
           <S.Download
-            href={`/cv/Burlak_Evgeniy_CV_${locale}_short.pdf`}
+            href={`/cv/Burlak_Evgeniy_CV_${locale}.pdf`}
             download
             aria-label={t('cvDownload')}
             title={t('cvDownload')}

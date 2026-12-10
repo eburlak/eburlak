@@ -1,7 +1,7 @@
 # Evgeniy Burlak
 
 **Senior Frontend Developer (React, TypeScript, Node.js)**
-Russia · remote only, UTC+3
+Russia · remote · hybrid: Simferopol, Moscow · UTC+3
 
 - phone: +7 978 810-67-42
 - email: [eugeneburlak@yandex.ru](mailto:eugeneburlak@yandex.ru)
@@ -11,21 +11,15 @@ Russia · remote only, UTC+3
 
 ## Summary
 
-Senior Frontend Developer with 12 years in commercial development: React and TypeScript, plus Node.js services and bots. Since 2022 doing product work at edna, a SaaS company in digital communications.
+Senior Frontend Developer with 12 years in commercial software development. My main stack is React and TypeScript. I also have backend experience: I build services and bots with Node.js.
 
-Author of open source TypeScript libraries on npm - no dependencies, no framework lock-in. The main one is my own charting library, maintained since 2018: combined, radar, pie, doughnut and funnel charts on a shared rendering core. Also input masks, toast notifications and tooltips.
+At edna I built the frontend for a SaaS product for monitoring sales conversations. On the contact-centre platform I developed tools for agents, including suggested replies, conversation summaries and snoozing.
 
-At edna I was the sole frontend developer on a new product and built its entire frontend from scratch. On the main product, a contact-centre platform, I moved around 80% of an eight-year-old codebase to function components and styled-components without pausing feature work, built the mobile version from scratch and optimised performance: bundle size, rendering, list virtualisation.
+I specialise in customer-facing chat and omnichannel contact centres: agent workspaces and messaging integrations. My data visualisation work includes trading charts and technical analysis tools. I have maintained my own TypeScript charting library since 2018.
 
-On Node.js - WhatsApp and VK Max bots exchanging messages through Apache Pulsar queues. I reverse-engineered the WebSocket protocol of the VK Max web client and wrote my own connection, through which the messenger is integrated into the product.
+Developed a component library used by multiple teams at edna. Interviewed and hired three people. Mentored a developer who progressed from junior to mid-level.
 
-A separate specialty is data visualisation: four years on exchange charts and technical-analysis tooling.
-
-I develop the shared component library used by other teams, review code, run technical interviews and mentor developers. I use AI agents (Claude Code, Codex) daily for refactoring, testing and prototyping interfaces. At edna I researched and designed a RAG prototype of an AI assistant for the customer chat widget. In personal projects I integrate local models through Ollama.
-
-I am actively learning backend development on Node.js (NestJS, PostgreSQL, Docker) to grow into a fullstack developer.
-
-Looking for a remote, full-time position.
+Looking for a full-time role, remote or hybrid.
 
 ---
 
@@ -34,37 +28,28 @@ Looking for a remote, full-time position.
 ### edna - Senior Frontend Developer
 *March 2022 - present*
 
-Product development in digital communications.
-Product team of 20 people, 3 of them frontend developers.
+**New SaaS product for monitoring sales conversations**
+Our team of three built an MVP of a sales conversation monitoring product in two months. As the sole frontend developer, I designed and built the interface from scratch.
+- Split the interface and access into three roles: manager, supervisor and administrator.
+- Let managers connect WhatsApp, Telegram and VK Max and supervisors review their conversation history.
+- Added VK Max support by reverse-engineering the web client WebSocket protocol and building a custom connector.
+- Built Node.js userbots for WhatsApp and VK Max that exchanged messages
+  through Apache Pulsar.
+- Integrated the frontend with the backend over REST and WebSocket.
 
-**New product - launched from scratch**
-A SaaS for monitoring and analysing how managers and salespeople talk to customers.
-A team of three: two backend developers and me as the only frontend developer.
+**Main product - contact-centre platform**
 
-- Designed and built the whole product frontend from scratch
-- Implemented messaging channel connections (WhatsApp, Telegram, VK Max), storing
-  and browsing conversation history, supervisor monitoring of conversations
-- Implemented access control across three roles (manager, supervisor, administrator)
-- Built user-account bots for WhatsApp and VK Max on Node.js, exchanging messages
-  through Apache Pulsar queues
-- Reverse-engineered the VK Max web client: intercepted and analysed its WebSocket traffic,
-  worked out the messaging protocol, built a prototype and then my own connector
-  that integrated VK Max into the product
-- Reverse-engineered a third-party WhatsApp library to work out how it operates
-  under the hood and which gateways it relies on
-- Talked to the backend over REST and WebSocket
-
-**Main product - evolving and modernising an eight-year-old contact-centre platform**
-One of three frontend developers on the team.
-
-- Moved around 80% of the codebase from class to function components and from SCSS
-  to styled-components; the migration is ongoing and never pauses product work
-- Built the mobile version of the interface from scratch on my own
-- Optimised performance: chunks and bundle size, rendering, list virtualisation
-- Took part in the full interface redesign, the remaining legacy containers are being rewritten now
-- Helped introduce testing - the project had none before,
-  now every new piece of code is covered with Jest and @testing-library/react
-- Build new features, maintain the legacy part, review code
+- Built the mobile interface from scratch and contributed to the redesign.
+- Developed the contact centre’s LLM-powered assistant. Agents can summarise conversations and insert suggested replies into drafts. Built the interface for configuring models and assigning assistants to individual agents.
+- Built the interface for snoozing conversations. Agents can add a note and set a timer for the conversation to return to the queue.
+- Developed the multilingual customer satisfaction survey builder, including question editing and previews. Improved survey reporting.
+- Improved the Litera5 spell-check integration so agents can review errors and suggested corrections before sending a message.
+- Developed channel setup for the omnichannel contact centre, including web chat, in-app chat, Facebook and Instagram.
+- Migrated around 70% of the codebase from class to function components and from SCSS
+  to styled-components without pausing feature development.
+- Virtualised conversation history, using same-height placeholders for offscreen messages where possible.
+- Helped introduce Jest and React Testing Library tests; code coverage reached 80%.
+- Built new features, maintained legacy code and reviewed changes.
 
 **Task shaping**
 
@@ -81,8 +66,7 @@ One of three frontend developers on the team.
   Use them for refactoring, code review and writing tests, and check every change before integrating it
 - Put together screen designs for main product features with AI agents (a prototype from the spec
   on design-system tokens, then the layout moved into Figma)
-- Automated merging dependency vulnerability reports with an AI agent.
-  A new report is merged into the list kept in the wiki, duplicates are removed, version bumps are collapsed
+- Sped up my development with AI agents: tasks that took about two days took roughly two hours. Automated merging dependency vulnerability reports.
 
 **RAG prototype for the customer chat widget**
 
@@ -101,8 +85,8 @@ A shared library for several edna products, used by frontend developers from oth
 
 **Hiring and mentoring**
 
-- Ran around 10 technical interviews
-- Mentored a colleague who grew from junior to middle and moved to another company product
+- Mentored a developer who progressed from junior to mid-level and moved to another product at edna
+- Conducted technical interviews and hired three people
 
 Stack: TypeScript, JavaScript, React, Redux, Redux Toolkit, styled-components, SCSS,
 Jest, @testing-library/react, Node.js, Apache Pulsar
@@ -141,7 +125,7 @@ Stack: JavaScript, Vue, jQuery, HTML, CSS, LESS, PHP, MySQL, WordPress
 
 ## Skills
 
-- **Languages:** TypeScript, JavaScript, Node.js
+- **Languages:** TypeScript, JavaScript, Node.js, Express
 - **Frontend:** React, Redux, Redux Toolkit, Next.js, styled-components, Sass/SCSS, Less
 - **Data visualisation:** my own charting library, exchange charts and technical analysis, Canvas
 - **Testing:** Jest, @testing-library/react, Playwright
@@ -154,10 +138,9 @@ Stack: JavaScript, Vue, jQuery, HTML, CSS, LESS, PHP, MySQL, WordPress
 
 ## Personal AI projects
 
-- **My own RAG service implementation** on a local Ollama. Together with AI agents built document upload into knowledge bases,
-  queued indexing with progress over WebSocket, streamed answers over SSE and Prometheus metrics
-- **Job-search bot** - integrated local models through Ollama to assess vacancies and draft
-  cover letters from verified facts
+- **Document Q&A service.** With AI agents, I built a RAG service on Ollama: vector search over uploaded documents and answers based on the matching passages.
+- **Job-search bot.** Aggregates vacancies from more than 10 job boards, uses an LLM to rate how well each matches my resume, writes cover letters and sends notifications to Telegram and email.
+
 ---
 
 ## Open source
@@ -167,7 +150,7 @@ I maintain [my own Next.js starter](https://github.com/eburlak/nextjs), which I 
 I publish reusable TypeScript libraries, built to native JavaScript, with no
 dependencies and no framework lock-in, MIT licence.
 
-**[Charting library](https://www.npmjs.com/package/burlak)** - my main personal project,
+**[Charting library](https://github.com/eburlak/burlak)** - my main personal project,
 maintained since 2018. Written from scratch, with no graphics libraries among its dependencies.
 
 - Combined, radar, pie, doughnut and funnel charts
@@ -175,13 +158,13 @@ maintained since 2018. Written from scratch, with no graphics libraries among it
 - The package also ships utilities for HTTP requests, dates, cookies,
   an event emitter, DOM and URL
 
-**[maskit](https://www.npmjs.com/package/maskit)** - input masks, declarative mask
+**[maskit](https://github.com/eburlak/maskit)** - input masks, declarative mask
 syntax, wiring through data attributes, lifecycle callbacks, cyrillic support
 
-**[notificit](https://www.npmjs.com/package/notificit)** - toast notifications, configurable
+**[notificit](https://github.com/eburlak/notificit)** - toast notifications, configurable
 animations, close modes, a global loading indicator, class-name customisation
 
-**[@eburlak/tooltip](https://www.npmjs.com/package/@eburlak/tooltip)** - tooltips, one
+**[@eburlak/tooltip](https://github.com/eburlak/tooltip)** - tooltips, one
 shared element gliding between anchors, wiring through data attributes, themes
 and accessibility out of the box
 

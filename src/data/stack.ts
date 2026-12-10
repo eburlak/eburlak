@@ -2,6 +2,7 @@ import ClaudeIcon from '@/assets/icons/claude.svg';
 import CordovaIcon from '@/assets/icons/cordova.svg';
 import DockerIcon from '@/assets/icons/docker.svg';
 import ElectronIcon from '@/assets/icons/electron.svg';
+import ExpressIcon from '@/assets/icons/express.svg';
 import FigmaIcon from '@/assets/icons/figma.svg';
 import GitIcon from '@/assets/icons/git.svg';
 import Html5Icon from '@/assets/icons/html5.svg';
@@ -59,6 +60,11 @@ export const stack: StackGroup[] = [
         icon: NodejsIcon,
         href: 'https://nodejs.org',
         brand: '#5fa04e',
+      },
+      {
+        name: 'Express',
+        icon: ExpressIcon,
+        href: 'https://expressjs.com',
       },
     ],
   },
