@@ -13,10 +13,6 @@ Russia · remote · hybrid: Simferopol, Moscow · UTC+3
 
 Senior Frontend Developer with 12 years in commercial software development. My main stack is JavaScript/TypeScript, React and Redux, plus backend work in Node.js. I take tasks from business requirements to release - I refine specs with the analyst, test decisions on a prototype and review code. I work daily with AI agents tailored to the project through rules, skills and MCP.
 
-At edna I built the frontend for a SaaS product for monitoring sales conversations. On the contact-centre platform I developed tools for agents, including suggested replies, conversation summaries and snoozing.
-
-Developed a component library for four edna products: teams build screens faster, and products share one style and one development standard. Interviewed and hired three people. Mentored a developer who progressed from junior to mid-level.
-
 Looking for a full-time role, remote or hybrid.
 
 ---
