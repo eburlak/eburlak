@@ -16,17 +16,27 @@ const About = () => {
   return (
     <Section id="about" title={t('about')}>
       {tProfile.raw('about').map((paragraph: string, index: number) => (
-        <p key={paragraph}>
-          {tProfile.rich(`about.${index}`, {
-            years,
-            nextStarter: (children) => (
-              <S.Link href="https://github.com/eburlak/nextjs" target="_blank" rel="noopener noreferrer">
-                {children}
-              </S.Link>
-            ),
-          })}
-        </p>
+        <p key={paragraph}>{tProfile(`about.${index}`, { years })}</p>
       ))}
+      <S.Projects>
+        {tProfile.raw('projects').map((project: string, index: number) => (
+          <li key={project}>
+            <span>
+              {tProfile.rich(`projects.${index}`, {
+                nextStarter: (children) => (
+                  <S.Link
+                    href="https://github.com/eburlak/nextjs"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {children}
+                  </S.Link>
+                ),
+              })}
+            </span>
+          </li>
+        ))}
+      </S.Projects>
     </Section>
   );
 };

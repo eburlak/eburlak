@@ -15,9 +15,7 @@ Senior Frontend Developer with 12 years in commercial software development. My m
 
 At edna I built the frontend for a SaaS product for monitoring sales conversations. On the contact-centre platform I developed tools for agents, including suggested replies, conversation summaries and snoozing.
 
-I specialise in customer-facing chat and omnichannel contact centres: agent workspaces and messaging integrations. My data visualisation work includes trading charts and technical analysis tools. I have maintained my own TypeScript charting library since 2018.
-
-Developed a component library used by multiple teams at edna. Interviewed and hired three people. Mentored a developer who progressed from junior to mid-level.
+Developed a component library for four edna products: teams build screens faster, and products share one style and one development standard. Interviewed and hired three people. Mentored a developer who progressed from junior to mid-level.
 
 Looking for a full-time role, remote or hybrid.
 
@@ -27,6 +25,8 @@ Looking for a full-time role, remote or hybrid.
 
 ### edna - Senior Frontend Developer
 *March 2022 - present*
+
+B2B chat platform - an omnichannel contact centre, a SaaS for monitoring sales conversations.
 
 **New SaaS product for monitoring sales conversations**
 Our team of three built an MVP of a sales conversation monitoring product in two months. As the sole frontend developer, I designed and built the interface from scratch.
@@ -43,12 +43,12 @@ Our team of three built an MVP of a sales conversation monitoring product in two
 - Developed the contact centre’s LLM-powered assistant. Agents can summarise conversations and insert suggested replies into drafts. Built the interface for configuring models and assigning assistants to individual agents.
 - Built the interface for snoozing conversations. Agents can add a note and set a timer for the conversation to return to the queue.
 - Developed the multilingual customer satisfaction survey builder, including question editing and previews. Improved survey reporting.
-- Improved the Litera5 spell-check integration so agents can review errors and suggested corrections before sending a message.
+- Improved the spell-check integration with the Litera5 API so agents can review errors and suggested corrections before sending a message.
 - Developed channel setup for the omnichannel contact centre, including web chat, in-app chat, Facebook and Instagram.
 - Migrated around 70% of the codebase from class to function components and from SCSS
-  to styled-components without pausing feature development.
-- Virtualised conversation history, using same-height placeholders for offscreen messages where possible.
-- Helped introduce Jest and React Testing Library tests; code coverage reached 80%.
+  to styled-components without pausing feature development: new features ship faster, new people onboard more easily, and upgrades of React and other libraries became possible.
+- Virtualised conversation history: better app performance on chats with 1,000+ messages, since only visible messages are rendered.
+- Helped introduce Jest and React Testing Library tests; code coverage reached 80%, which meant fewer regressions, less manual testing and safe refactoring.
 - Built new features, maintained legacy code and reviewed changes.
 
 **Task shaping**
@@ -78,7 +78,7 @@ Our team of three built an MVP of a sales conversation monitoring product in two
   IVFFlat with exact search, assessed prompt injection risks and the limits of PDF text extraction
 
 **Internal component library**
-A shared library for several edna products, used by frontend developers from other teams.
+A shared library for four edna products, used by frontend developers from other teams. Teams build screens faster, and products share one style and one development standard.
 
 - Evolve the API of existing components, added several new ones
 - Review changes from developers of other teams
@@ -96,11 +96,11 @@ Jest, @testing-library/react, Node.js, Apache Pulsar
 ### Sobix - Frontend Developer
 *May 2018 - March 2022*
 
-Outsourced development of fintech products for clients.
+Outsourced development of fintech products for clients: a forex exchange and a crypto wallet.
 Teams of 1-2 frontend and 1-2 backend developers per product.
 
 - Built interfaces for a forex exchange and a crypto wallet
-- Evolved the in-house package for exchange charts of various types, technical-analysis
+- Evolved the in-house package for real-time exchange charts of various types over WebSocket, technical-analysis
   tools and indicators (RSI and others)
 - Built desktop apps on Electron for macOS, Windows and Linux,
   and an Android build on Cordova
@@ -136,35 +136,34 @@ Stack: JavaScript, Vue, jQuery, HTML, CSS, LESS, PHP, MySQL, WordPress
 
 ---
 
-## Personal AI projects
+## Personal projects
 
-- **Document Q&A service.** With AI agents, I built a RAG service on Ollama: vector search over uploaded documents and answers based on the matching passages.
-- **Job-search bot.** Aggregates vacancies from more than 10 job boards, uses an LLM to rate how well each matches my resume, writes cover letters and sends notifications to Telegram and email.
+- **Document Q&A service.** With AI agents, I built a RAG service on Ollama: vector search over uploaded documents, a REST API for document queries and answers based on the matching passages.
+- **Job-search bot.** Aggregates vacancies from more than 10 job boards, uses a local LLM on Ollama to rate how well each matches my resume, writes cover letters and sends notifications to Telegram and email.
+- I maintain [my own Next.js starter](https://github.com/eburlak/nextjs), which I use as the starting point for new projects.
 
 ---
 
 ## Open source
 
-I maintain [my own Next.js starter](https://github.com/eburlak/nextjs), which I use as the starting point for new projects.
-
 I publish reusable TypeScript libraries, built to native JavaScript, with no
 dependencies and no framework lock-in, MIT licence.
 
-**[Charting library](https://github.com/eburlak/burlak)** - my main personal project,
-maintained since 2018. Written from scratch, with no graphics libraries among its dependencies.
+**[burlak](https://www.npmjs.com/package/burlak)** - my main personal project, maintained since 2018.
+My own dependency-free package of utilities and charts that I carry from project to project. Written from scratch.
 
 - Combined, radar, pie, doughnut and funnel charts
 - A shared rendering core and one settings system for all chart types
 - The package also ships utilities for HTTP requests, dates, cookies,
   an event emitter, DOM and URL
 
-**[maskit](https://github.com/eburlak/maskit)** - input masks, declarative mask
+**[maskit](https://www.npmjs.com/package/maskit)** - input masks, declarative mask
 syntax, wiring through data attributes, lifecycle callbacks, cyrillic support
 
-**[notificit](https://github.com/eburlak/notificit)** - toast notifications, configurable
+**[notificit](https://www.npmjs.com/package/notificit)** - toast notifications, configurable
 animations, close modes, a global loading indicator, class-name customisation
 
-**[@eburlak/tooltip](https://github.com/eburlak/tooltip)** - tooltips, one
+**[@eburlak/tooltip](https://www.npmjs.com/package/@eburlak/tooltip)** - tooltips, one
 shared element gliding between anchors, wiring through data attributes, themes
 and accessibility out of the box
 

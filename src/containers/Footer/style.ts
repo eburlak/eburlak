@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import styled, { css } from 'styled-components';
+import styled from 'styled-components';
 
 import { dashedEdge, stripes } from '@/styles/mixins';
 import { duration } from '@/styles/animations';
@@ -31,28 +31,10 @@ export const Credits = styled.div`
   color: ${({ theme }) => theme.colors.mutedForeground};
 `;
 
-export const Links = styled.div`
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 16px;
-`;
-
-const hoverable = css`
+export const PolicyLink = styled(Link)`
   transition: color ${duration.fast}ms ease;
 
   &:hover {
     color: ${({ theme }) => theme.colors.foreground};
   }
-`;
-
-export const PolicyLink = styled(Link)`
-  ${hoverable}
-`;
-
-export const Settings = styled.button`
-  font: inherit;
-  color: inherit;
-  cursor: pointer;
-  ${hoverable}
 `;

@@ -49,6 +49,8 @@ const Experience = () => {
                     </S.Meta>
                   </S.PositionHeader>
 
+                  <S.Product>{tExperience(`${position.key}.product`)}</S.Product>
+
                   <S.Description>
                     {tExperience
                       .raw(`${position.key}.points`)

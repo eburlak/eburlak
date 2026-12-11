@@ -1,7 +1,6 @@
-import styled, { css } from 'styled-components';
+import styled from 'styled-components';
 
 import { dashedEdge } from '@/styles/mixins';
-import { duration, easing } from '@/styles/animations';
 import { font } from '@/styles/theme';
 
 export const Table = styled.table`
@@ -42,52 +41,6 @@ export const Table = styled.table`
 
   & + p {
     margin-top: 12px;
-  }
-`;
-
-export const Actions = styled.div`
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 16px;
-`;
-
-const pill = css`
-  padding: 8px 14px;
-  border-radius: 9999px;
-  font-size: 12px;
-`;
-
-export const Action = styled.button`
-  ${pill}
-  border: 1px solid ${({ theme }) => theme.colors.foreground};
-  background-color: ${({ theme }) => theme.colors.foreground};
-  color: ${({ theme }) => theme.colors.background};
-  font-family: ${font.mono};
-  cursor: pointer;
-  transition: scale ${duration.base}ms ${easing.spring};
-
-  &:hover {
-    scale: 1.03;
-  }
-
-  &:active {
-    scale: 0.97;
-  }
-`;
-
-export const Link = styled.a`
-  ${pill}
-  border: ${dashedEdge};
-  font-family: ${font.mono};
-  color: ${({ theme }) => theme.colors.mutedForeground};
-  transition:
-    background-color ${duration.fast}ms ease,
-    color ${duration.fast}ms ease;
-
-  &:hover {
-    background-color: ${({ theme }) => theme.colors.accent};
-    color: ${({ theme }) => theme.colors.foreground};
   }
 `;
 

@@ -4,8 +4,6 @@ import { getLocale, getTranslations } from 'next-intl/server';
 import { cookies } from 'next/headers';
 import React from 'react';
 
-import Consent from '@/components/Consent';
-import Metrica from '@/components/Metrica';
 import { Modals } from '@/components/Modal';
 import Footer from '@/containers/Footer';
 import Header from '@/containers/Header';
@@ -15,8 +13,6 @@ import Notification from '@/providers/Notification';
 import Theme from '@/providers/Theme';
 import TooltipProvider from '@/providers/Tooltip';
 import type { TTheme } from '@/providers/Theme';
-import * as consentConstant from '@/consent/constant';
-import { getRecord } from '@/consent/helpers';
 import * as i18nConstant from '@/i18n/constant';
 import * as themeConstant from '@/styles/constant';
 import StoreProvider from '@/store/provider';
@@ -68,8 +64,6 @@ const Layout = async ({ children }: React.PropsWithChildren) => {
       : themeConstant.fallback
   ) as TTheme;
 
-  const consent = getRecord(cookieStore.get(consentConstant.key)?.value);
-
   return (
     <Notification>
       <html className={Fonts.className} lang={locale}>
@@ -85,13 +79,11 @@ const Layout = async ({ children }: React.PropsWithChildren) => {
                     <Modals />
                     {children}
                     <Footer />
-                    <Consent initial={consent?.value ?? null} />
                   </NextIntlClientProvider>
                 </ThemeProvider>
               </StyleProvider>
             </StoreProvider>
           </Theme>
-          {consent?.value === 'granted' && <Metrica />}
         </body>
       </html>
     </Notification>

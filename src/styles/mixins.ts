@@ -4,6 +4,25 @@ import { font } from './theme';
 
 export const dashedEdge = css`1px dashed ${({ theme }) => theme.colors.edge}`;
 
+export const listWithHyphens = css`
+  font-size: 14px;
+  color: ${({ theme }) => theme.colors.mutedForeground};
+
+  li {
+    display: flex;
+    gap: 8px;
+  }
+
+  li + li {
+    margin-top: 4px;
+  }
+
+  li::before {
+    content: '-';
+    color: ${({ theme }) => theme.colors.edge};
+  }
+`;
+
 export const flexContainer = ({
   count,
   gap,

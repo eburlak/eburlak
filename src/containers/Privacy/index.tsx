@@ -2,18 +2,14 @@
 
 import { useTranslations } from 'next-intl';
 
-import { consent } from '@/components/Consent';
 import Section from '@/components/Section';
-import { getVersionDate } from '@/consent/helpers';
 import { profile, SITE_URL } from '@/data/profile';
 
 import List from './components/List';
 
 import * as S from './style';
 
-const YANDEX_POLICY_URL = 'https://yandex.ru/legal/confidential/';
-const YANDEX_OPT_OUT_URL =
-  'https://yandex.ru/support/metrica/general/opt-out.html';
+const UPDATED_AT = new Date(2026, 11, 11);
 
 type TColumns = {
   name: string;
@@ -74,34 +70,18 @@ const Privacy = () => {
         </S.Table>
 
         <p>{t('cookies.note')}</p>
-
-        <S.Actions>
-          <S.Action type="button" onClick={consent.open}>
-            {t('cookies.action')}
-          </S.Action>
-        </S.Actions>
       </Section>
 
       <Section id="sharing" title={t('sharing.title')}>
         <List path="sharing.items" />
         <p>{t('sharing.note')}</p>
-
-        <S.Actions>
-          <S.Link href={YANDEX_POLICY_URL} target="_blank" rel="noreferrer">
-            {t('sharing.yandexPolicy')}
-          </S.Link>
-
-          <S.Link href={YANDEX_OPT_OUT_URL} target="_blank" rel="noreferrer">
-            {t('sharing.optOut')}
-          </S.Link>
-        </S.Actions>
       </Section>
 
       <Section id="retention" title={t('retention.title')}>
         <List path="retention.items" />
       </Section>
 
-      <S.Updated>{t('updated', { date: getVersionDate() })}</S.Updated>
+      <S.Updated>{t('updated', { date: UPDATED_AT })}</S.Updated>
     </>
   );
 };

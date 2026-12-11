@@ -1,6 +1,6 @@
 import styled from 'styled-components';
 
-import { dashedEdge } from '@/styles/mixins';
+import { dashedEdge, listWithHyphens } from '@/styles/mixins';
 import { font } from '@/styles/theme';
 
 export const Wrapper = styled.div`
@@ -86,24 +86,14 @@ export const PositionTitle = styled.h4`
   font-weight: 600;
 `;
 
+export const Product = styled.p`
+  margin-top: 4px;
+  font-size: 14px;
+`;
+
 export const Description = styled.ul`
   margin-top: 6px;
-  font-size: 14px;
-  color: ${({ theme }) => theme.colors.mutedForeground};
-
-  li {
-    display: flex;
-    gap: 8px;
-  }
-
-  li + li {
-    margin-top: 4px;
-  }
-
-  li::before {
-    content: '-';
-    color: ${({ theme }) => theme.colors.edge};
-  }
+  ${listWithHyphens}
 `;
 
 export const Skills = styled.ul`
