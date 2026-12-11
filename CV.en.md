@@ -36,7 +36,7 @@ Our team of three built an MVP of a sales conversation monitoring product in two
 **Main product - contact-centre platform**
 
 - Built the mobile interface from scratch and contributed to the redesign.
-- Developed the contact centre’s LLM-powered assistant. Agents can summarise conversations and insert suggested replies into drafts. Built the interface for configuring models and assigning assistants to individual agents.
+- Developed the contact centre’s LLM-powered assistant: agents get conversation summaries and suggested replies. Built the interface for configuring models and assigning assistants to individual agents.
 - Built the interface for snoozing conversations. Agents can add a note and set a timer for the conversation to return to the queue.
 - Built the multilingual customer satisfaction survey builder, including question editing and previews.
 - Built the spell-check integration with the Litera5 API so agents can review errors and suggested corrections before sending a message.
