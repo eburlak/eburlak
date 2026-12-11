@@ -11,7 +11,15 @@ Russia · remote · hybrid: Simferopol, Moscow · UTC+3
 
 ## Summary
 
-Senior Frontend Developer with 12 years in commercial software development. My main stack is JavaScript/TypeScript, React and Redux, plus backend work in Node.js. I take tasks from business requirements to release - I refine specs with the analyst, test decisions on a prototype and review code. I work daily with AI agents tailored to the project through rules, skills and MCP.
+Senior Frontend Developer with 12 years in commercial software development. My main stack is JavaScript/TypeScript, React and Redux, plus backend work in Node.js.
+
+- I take tasks from business requirements to release: I refine specs with the analyst, test decisions on a prototype and review code.
+- I build products from scratch and evolve large codebases: refactoring without pausing feature work, tests, performance.
+- I develop a component library used by several products.
+- I build real-time interfaces and data visualisation: WebSocket, exchange charts, technical analysis.
+- In Node.js I write userbots for messengers and work with message queues (Apache Pulsar).
+- I run technical interviews and mentor developers.
+- I work with AI agents tailored to the project through rules, skills and MCP.
 
 Looking for a full-time role, remote or hybrid.
 

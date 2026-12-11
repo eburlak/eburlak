@@ -7,6 +7,7 @@ const en = {
     stack: 'Stack',
     experience: 'Experience',
     packages: 'Packages',
+    projects: 'Projects',
     cv: 'CV',
     cvDownload: 'Download CV as PDF',
   },
@@ -16,6 +17,7 @@ const en = {
     stack: 'Stack',
     experience: 'Experience',
     packages: 'Packages',
+    projects: 'Projects',
     education: 'Education',
   },
   profile: {
@@ -27,9 +29,20 @@ const en = {
     availability: 'Open to new opportunities',
     verified: 'verified',
     about: [
-      'Senior Frontend Developer with {years, plural, one {# year} other {# years}} in commercial software development. My main stack is JavaScript/TypeScript, React and Redux, plus backend work in Node.js. I take tasks from business requirements to release - I refine specs with the analyst, test decisions on a prototype and review code. I work daily with AI agents tailored to the project through rules, skills and MCP.',
+      'Senior Frontend Developer with {years, plural, one {# year} other {# years}} in commercial software development. My main stack is JavaScript/TypeScript, React and Redux, plus backend work in Node.js.',
     ],
-    projects: [
+    competencies: [
+      'I take tasks from business requirements to release: I refine specs with the analyst, test decisions on a prototype and review code.',
+      'I build products from scratch and evolve large codebases: refactoring without pausing feature work, tests, performance.',
+      'I develop a component library used by several products.',
+      'I build real-time interfaces and data visualisation: WebSocket, exchange charts, technical analysis.',
+      'In Node.js I write userbots for messengers and work with message queues (Apache Pulsar).',
+      'I run technical interviews and mentor developers.',
+      'I work with AI agents tailored to the project through rules, skills and MCP.',
+    ],
+  },
+  projects: {
+    items: [
       'With AI agents, I built a RAG service on Ollama: vector search over uploaded documents, a REST API for document queries and answers based on the matching passages.',
       'My job-search bot aggregates vacancies from more than 10 job boards, uses a local LLM on Ollama to rate how well each matches my resume, writes cover letters and sends notifications to Telegram and email.',
       'I maintain <nextStarter>my own Next.js starter</nextStarter> as the starting point for new projects.',

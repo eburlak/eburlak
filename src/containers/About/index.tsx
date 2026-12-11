@@ -18,25 +18,13 @@ const About = () => {
       {tProfile.raw('about').map((paragraph: string, index: number) => (
         <p key={paragraph}>{tProfile(`about.${index}`, { years })}</p>
       ))}
-      <S.Projects>
-        {tProfile.raw('projects').map((project: string, index: number) => (
-          <li key={project}>
-            <span>
-              {tProfile.rich(`projects.${index}`, {
-                nextStarter: (children) => (
-                  <S.Link
-                    href="https://github.com/eburlak/nextjs"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {children}
-                  </S.Link>
-                ),
-              })}
-            </span>
+      <S.Competencies>
+        {tProfile.raw('competencies').map((competency: string) => (
+          <li key={competency}>
+            <span>{competency}</span>
           </li>
         ))}
-      </S.Projects>
+      </S.Competencies>
     </Section>
   );
 };
