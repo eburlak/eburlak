@@ -68,6 +68,7 @@ const en = {
         'Our team of three built an MVP of a sales conversation monitoring product in two months. As the sole frontend developer, I designed and built the interface from scratch.',
         'Split the interface and access into three roles: manager, supervisor and administrator. Let managers connect WhatsApp, Telegram and VK Max and supervisors review their conversation history.',
         'Added VK Max support by reverse-engineering the web client WebSocket protocol and building a custom connector. Built Node.js userbots for WhatsApp and VK Max. Services in the product exchange messages through Apache Pulsar.',
+        'Wrote end-to-end tests with Playwright: regressions are caught before release and the product became more stable.',
         'Built the mobile version of the contact-centre platform from scratch and contributed to the interface redesign.',
         'Developed the contact centre’s LLM-powered assistant: agents get conversation summaries and suggested replies. Built the interface for configuring models and assigning assistants to individual agents.',
         'Built the interface for snoozing conversations. Agents can add a note and set a timer for the conversation to return to the queue.',

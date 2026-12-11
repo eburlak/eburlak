@@ -39,6 +39,7 @@ Our team of three built an MVP of a sales conversation monitoring product in two
 - Added VK Max support by reverse-engineering the web client WebSocket protocol and building a custom connector.
 - Built Node.js userbots for WhatsApp and VK Max.
   Services in the product exchange messages through Apache Pulsar.
+- Wrote end-to-end tests with Playwright: regressions are caught before release and the product became more stable.
 - Integrated the frontend with the backend over REST and WebSocket.
 
 **Main product - contact-centre platform**
