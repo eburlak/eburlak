@@ -35,7 +35,7 @@ const en = {
       'I take tasks from business requirements to release: I refine specs with the analyst, test decisions on a prototype and review code.',
       'I build products from scratch and evolve large codebases: refactoring without pausing feature work, tests, performance.',
       'I develop a component library used by several products.',
-      'I build real-time interfaces and data visualisation: WebSocket, exchange charts, technical analysis.',
+      'I build interfaces with real-time data and data visualisation: WebSocket, dashboards, exchange charts.',
       'In Node.js I write userbots for messengers and work with message queues (Apache Pulsar).',
       'I run technical interviews and mentor developers.',
       'I work with AI agents tailored to the project through rules, skills and MCP.',
