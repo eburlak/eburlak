@@ -7,7 +7,7 @@ import Telemetry from './components/Telemetry';
 import * as S from './style';
 
 const Footer = () => {
-  const t = useTranslations();
+  const t = useTranslations('profile');
 
   return (
     <S.Wrapper>
@@ -15,10 +15,8 @@ const Footer = () => {
       <Telemetry />
       <S.Credits>
         <p>
-          &copy; {new Date().getFullYear()} {t('profile.name')}
+          &copy; {new Date().getFullYear()} {t('name')}
         </p>
-
-        <S.PolicyLink href="/privacy">{t('privacy.link')}</S.PolicyLink>
       </S.Credits>
     </S.Wrapper>
   );
