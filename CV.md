@@ -121,11 +121,12 @@ Jest, @testing-library/react, Node.js, Apache Pulsar
 
 ## Навыки
 
-- **Языки:** TypeScript, JavaScript, Node.js, Express
+- **Языки:** TypeScript, JavaScript
+- **Backend:** Node.js, Express, Apache Pulsar
 - **Frontend:** React, Redux, Redux Toolkit, Next.js, styled-components, Sass/SCSS, Less
 - **Визуализация данных:** собственная библиотека графиков, биржевые графики и теханализ, Canvas
 - **Тестирование:** Jest, @testing-library/react, Playwright
-- **Сборка и инфраструктура:** Vite, Webpack, Docker, Git
+- **Сборка и инфраструктура:** Vite, Webpack, Docker, Nginx, Git
 - **Кроссплатформенная разработка:** Electron, Cordova
 - **AI-инструменты:** Claude Code, Codex, MCP, Ollama, прототипирование RAG
 - **Инструменты:** Storybook, Figma, Swagger

@@ -121,11 +121,12 @@ Stack: JavaScript, Vue, jQuery, HTML, CSS, LESS, PHP, MySQL, WordPress
 
 ## Skills
 
-- **Languages:** TypeScript, JavaScript, Node.js, Express
+- **Languages:** TypeScript, JavaScript
+- **Backend:** Node.js, Express, Apache Pulsar
 - **Frontend:** React, Redux, Redux Toolkit, Next.js, styled-components, Sass/SCSS, Less
 - **Data visualisation:** my own charting library, exchange charts and technical analysis, Canvas
 - **Testing:** Jest, @testing-library/react, Playwright
-- **Build and infrastructure:** Vite, Webpack, Docker, Git
+- **Build and infrastructure:** Vite, Webpack, Docker, Nginx, Git
 - **Cross-platform:** Electron, Cordova
 - **AI tools:** Claude Code, Codex, MCP, Ollama, RAG prototyping
 - **Tools:** Storybook, Figma, Swagger

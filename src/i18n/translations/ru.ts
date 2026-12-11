@@ -37,6 +37,7 @@ const ru = {
   },
   stack: {
     languages: 'Языки',
+    backend: 'Backend',
     frontend: 'Frontend',
     testing: 'Тестирование',
     build: 'Сборка и инфраструктура',

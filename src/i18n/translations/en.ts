@@ -37,6 +37,7 @@ const en = {
   },
   stack: {
     languages: 'Languages',
+    backend: 'Backend',
     frontend: 'Frontend',
     testing: 'Testing',
     build: 'Build and infrastructure',

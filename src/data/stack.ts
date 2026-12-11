@@ -11,7 +11,9 @@ import JestIcon from '@/assets/icons/jest.svg';
 import LessIcon from '@/assets/icons/less.svg';
 import McpIcon from '@/assets/icons/mcp.svg';
 import NextjsIcon from '@/assets/icons/nextjs.svg';
+import NginxIcon from '@/assets/icons/nginx.svg';
 import PlaywrightIcon from '@/assets/icons/playwright.svg';
+import PulsarIcon from '@/assets/icons/pulsar.svg';
 import NodejsIcon from '@/assets/icons/nodejs.svg';
 import OllamaIcon from '@/assets/icons/ollama.svg';
 import OpenaiIcon from '@/assets/icons/openai.svg';
@@ -55,6 +57,11 @@ export const stack: StackGroup[] = [
         href: 'https://developer.mozilla.org/docs/Web/JavaScript',
         brand: '#f7df1e',
       },
+    ],
+  },
+  {
+    key: 'backend',
+    items: [
       {
         name: 'Node.js',
         icon: NodejsIcon,
@@ -65,6 +72,12 @@ export const stack: StackGroup[] = [
         name: 'Express',
         icon: ExpressIcon,
         href: 'https://expressjs.com',
+      },
+      {
+        name: 'Apache Pulsar',
+        icon: PulsarIcon,
+        href: 'https://pulsar.apache.org',
+        brand: '#188fff',
       },
     ],
   },
@@ -153,6 +166,12 @@ export const stack: StackGroup[] = [
         icon: DockerIcon,
         href: 'https://www.docker.com',
         brand: '#2496ed',
+      },
+      {
+        name: 'Nginx',
+        icon: NginxIcon,
+        href: 'https://nginx.org',
+        brand: '#009639',
       },
       {
         name: 'Git',
