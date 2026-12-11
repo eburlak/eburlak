@@ -27,14 +27,14 @@ const en = {
     availability: 'Open to new opportunities',
     verified: 'verified',
     about: [
-      'Senior Frontend Developer with {years, plural, one {# year} other {# years}} in commercial software development. My main stack is React and TypeScript. I also have backend experience: I build services and bots with Node.js.',
+      'Senior Frontend Developer with {years, plural, one {# year} other {# years}} in commercial software development. My main stack is JavaScript/TypeScript, React and Redux, plus backend work in Node.js. I take tasks from business requirements to release - I refine specs with the analyst, test decisions on a prototype and review code. I work daily with AI agents tailored to the project through rules, skills and MCP.',
       'At edna I built the frontend for a SaaS product for monitoring sales conversations. On the contact-centre platform I developed tools for agents, including suggested replies, conversation summaries and snoozing.',
       'Developed an internal component library for four edna products: teams build screens faster, and products share one style and one development standard. Interviewed and hired three people. Mentored a developer from junior to mid-level.',
     ],
     projects: [
       'With AI agents, I built a RAG service on Ollama: vector search over uploaded documents, a REST API for document queries and answers based on the matching passages.',
       'My job-search bot aggregates vacancies from more than 10 job boards, uses a local LLM on Ollama to rate how well each matches my resume, writes cover letters and sends notifications to Telegram and email.',
-      'I use <nextStarter>my Next.js starter</nextStarter> as the starting point for new projects.',
+      'I maintain <nextStarter>my own Next.js starter</nextStarter> as the starting point for new projects.',
     ],
   },
   stack: {

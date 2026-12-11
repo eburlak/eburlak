@@ -11,7 +11,7 @@ Russia · remote · hybrid: Simferopol, Moscow · UTC+3
 
 ## Summary
 
-Senior Frontend Developer with 12 years in commercial software development. My main stack is React and TypeScript. I also have backend experience: I build services and bots with Node.js.
+Senior Frontend Developer with 12 years in commercial software development. My main stack is JavaScript/TypeScript, React and Redux, plus backend work in Node.js. I take tasks from business requirements to release - I refine specs with the analyst, test decisions on a prototype and review code. I work daily with AI agents tailored to the project through rules, skills and MCP.
 
 At edna I built the frontend for a SaaS product for monitoring sales conversations. On the contact-centre platform I developed tools for agents, including suggested replies, conversation summaries and snoozing.
 
@@ -140,7 +140,7 @@ Stack: JavaScript, Vue, jQuery, HTML, CSS, LESS, PHP, MySQL, WordPress
 
 - **Document Q&A service.** With AI agents, I built a RAG service on Ollama: vector search over uploaded documents, a REST API for document queries and answers based on the matching passages.
 - **Job-search bot.** Aggregates vacancies from more than 10 job boards, uses a local LLM on Ollama to rate how well each matches my resume, writes cover letters and sends notifications to Telegram and email.
-- I maintain [my own Next.js starter](https://github.com/eburlak/nextjs), which I use as the starting point for new projects.
+- I maintain [my own Next.js starter](https://github.com/eburlak/nextjs) as the starting point for new projects.
 
 ---
 
