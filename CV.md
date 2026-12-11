@@ -122,7 +122,7 @@ Jest, @testing-library/react, Node.js, Apache Pulsar
 ## Навыки
 
 - **Языки:** TypeScript, JavaScript
-- **Backend:** Node.js, Express, Apache Pulsar
+- **Backend:** Node.js, Express, Apache Pulsar, Redis
 - **Frontend:** React, Redux, Redux Toolkit, Next.js, styled-components, Sass/SCSS, Less
 - **Визуализация данных:** собственная библиотека графиков, биржевые графики и теханализ, Canvas
 - **Тестирование:** Jest, @testing-library/react, Playwright

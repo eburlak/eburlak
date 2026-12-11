@@ -18,6 +18,7 @@ import NodejsIcon from '@/assets/icons/nodejs.svg';
 import OllamaIcon from '@/assets/icons/ollama.svg';
 import OpenaiIcon from '@/assets/icons/openai.svg';
 import ReactIcon from '@/assets/icons/react.svg';
+import RedisIcon from '@/assets/icons/redis.svg';
 import ReduxIcon from '@/assets/icons/redux.svg';
 import SassIcon from '@/assets/icons/sass.svg';
 import StorybookIcon from '@/assets/icons/storybook.svg';
@@ -78,6 +79,12 @@ export const stack: StackGroup[] = [
         icon: PulsarIcon,
         href: 'https://pulsar.apache.org',
         brand: '#188fff',
+      },
+      {
+        name: 'Redis',
+        icon: RedisIcon,
+        href: 'https://redis.io',
+        brand: '#ff4438',
       },
     ],
   },
