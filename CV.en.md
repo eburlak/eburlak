@@ -38,9 +38,10 @@ Our team of three built an MVP of a sales conversation monitoring product in two
 - Built the mobile interface from scratch and contributed to the redesign.
 - Developed the contact centre’s LLM-powered assistant. Agents can summarise conversations and insert suggested replies into drafts. Built the interface for configuring models and assigning assistants to individual agents.
 - Built the interface for snoozing conversations. Agents can add a note and set a timer for the conversation to return to the queue.
-- Developed the multilingual customer satisfaction survey builder, including question editing and previews. Improved survey reporting.
-- Improved the spell-check integration with the Litera5 API so agents can review errors and suggested corrections before sending a message.
-- Developed channel setup for the omnichannel contact centre, including web chat, in-app chat, Facebook and Instagram.
+- Built the multilingual customer satisfaction survey builder, including question editing and previews.
+- Built the spell-check integration with the Litera5 API so agents can review errors and suggested corrections before sending a message.
+- Developed channel setup for the omnichannel contact centre, including web chat, in-app chat, Facebook and Instagram, and let agents merge chats from different channels into a single client.
+- Built report exports for supervisors across various contact-centre metrics from scratch.
 - Migrated around 70% of the codebase from class to function components and from SCSS
   to styled-components without pausing feature development: new features ship faster, new people onboard more easily, and upgrades of React and other libraries became possible.
 - Virtualised conversation history: better app performance on chats with 1,000+ messages, since only visible messages are rendered.
