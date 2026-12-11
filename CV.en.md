@@ -29,8 +29,8 @@ Our team of three built an MVP of a sales conversation monitoring product in two
 - Split the interface and access into three roles: manager, supervisor and administrator.
 - Let managers connect WhatsApp, Telegram and VK Max and supervisors review their conversation history.
 - Added VK Max support by reverse-engineering the web client WebSocket protocol and building a custom connector.
-- Built Node.js userbots for WhatsApp and VK Max that exchanged messages
-  through Apache Pulsar.
+- Built Node.js userbots for WhatsApp and VK Max.
+  Services in the product exchange messages through Apache Pulsar.
 - Integrated the frontend with the backend over REST and WebSocket.
 
 **Main product - contact-centre platform**
