@@ -5,7 +5,7 @@
 
 - телефон: +7 978 810-67-42
 - email: [eugeneburlak@yandex.ru](mailto:eugeneburlak@yandex.ru)
-- [сайт](https://eburlak.vercel.app) · [github](https://github.com/eburlak) · [npm](https://www.npmjs.com/~eburlak) · [codepen](https://codepen.io/eburlak) · [linkedin](https://www.linkedin.com/in/evgeniy-burlak-5216b4125) · [telegram](https://t.me/eburlak)
+- [сайт](https://eburlak.vercel.app) · [github](https://github.com/eburlak) · [npm](https://www.npmjs.com/~eburlak) · [codepen](https://codepen.io/eburlak) · [linkedin](https://www.linkedin.com/in/evgeniy-burlak-5216b4125) · [хабр карьера](https://career.habr.com/ebrlk) · [сетка](https://setka.ru/users/9cbcfcd8-efe0-4e19-a512-802d870ca3cf) · [telegram](https://t.me/eburlak)
 
 ---
 

@@ -9,6 +9,8 @@
 [![CodePen](https://img.shields.io/badge/CodePen-eburlak-000?style=flat-square&logo=codepen&logoColor=white)](https://codepen.io/eburlak)
 [![Telegram](https://img.shields.io/badge/Telegram-@eburlak-26a5e4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/eburlak)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-evgeniy--burlak-0a66c2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/evgeniy-burlak-5216b4125)
+[![Habr Career](https://img.shields.io/badge/%D0%A5%D0%B0%D0%B1%D1%80_%D0%9A%D0%B0%D1%80%D1%8C%D0%B5%D1%80%D0%B0-ebrlk-65a3be?style=flat-square&logo=habr&logoColor=white)](https://career.habr.com/ebrlk)
+[![Сетка](https://img.shields.io/badge/%D0%A1%D0%B5%D1%82%D0%BA%D0%B0-%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D0%B9_%D0%91%D1%83%D1%80%D0%BB%D0%B0%D0%BA-6b21f5?style=flat-square)](https://setka.ru/users/9cbcfcd8-efe0-4e19-a512-802d870ca3cf)
 [![Email](https://img.shields.io/badge/Email-eugeneburlak@yandex.ru-ea4335?style=flat-square&logo=maildotru&logoColor=white)](mailto:eugeneburlak@yandex.ru)
 
 </div>

@@ -22,7 +22,11 @@ const getEdgesCss = (columns: number) => css`
 `;
 
 export const Wrapper = styled.ul`
-  ${flexContainer({ count: 3, gap: '0px' })}
+  ${flexContainer({ count: 4, gap: '0px' })}
+
+  ${media.medium} {
+    --count: 2;
+  }
 
   ${media.small} {
     --count: 1;
@@ -32,7 +36,11 @@ export const Wrapper = styled.ul`
 export const Item = styled.li`
   min-width: 0;
   ${flexItem}
-  ${getEdgesCss(3)}
+  ${getEdgesCss(4)}
+
+  ${media.medium} {
+    ${getEdgesCss(2)}
+  }
 
   ${media.small} {
     ${getEdgesCss(1)}
@@ -44,7 +52,7 @@ export const Link = styled.a`
   height: 100%;
   flex-direction: column;
   gap: 4px;
-  padding: 12px 16px;
+  padding: 12px;
   transition: background-color ${duration.fast}ms ease;
 
   &:hover {
