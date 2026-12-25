@@ -56,13 +56,6 @@ export const Footer = styled.div`
   margin-top: 12px;
 `;
 
-export const InstallCommand = styled.code`
-  padding: 4px 8px;
-  border-radius: 6px;
-  background-color: ${({ theme }) => theme.colors.muted};
-  font-size: 12px;
-`;
-
 export const Metrics = styled.dl`
   display: flex;
   flex-wrap: wrap;

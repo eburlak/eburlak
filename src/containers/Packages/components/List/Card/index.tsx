@@ -8,8 +8,10 @@ import ScrambleText from '@/components/ScrambleText';
 import Skeleton from '@/components/Skeleton';
 import { useAppSelector } from '@/store/hooks';
 
+import Chart from './Chart';
 import Downloads from './Downloads';
 import { getFormattedDate } from './helpers';
+import InstallCommand from './InstallCommand';
 import type { TProps } from './types';
 
 import * as S from './style';
@@ -45,8 +47,12 @@ const Card = ({ item }: TProps) => {
 
       <S.Description>{t(item.name)}</S.Description>
 
+      {(isLoading || snapshot?.dailyDownloads) && (
+        <Chart dailyDownloads={snapshot?.dailyDownloads ?? null} />
+      )}
+
       <S.Footer>
-        <S.InstallCommand>npm i {item.name}</S.InstallCommand>
+        <InstallCommand packageName={item.name} />
 
         <S.Metrics>
           <div>

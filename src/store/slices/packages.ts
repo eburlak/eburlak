@@ -4,7 +4,7 @@ import { createSlice, createAsyncThunk } from '@reduxjs/toolkit';
 import request from '@/store/request';
 
 const REGISTRY_URL = 'https://registry.npmjs.org';
-const DOWNLOADS_URL = 'https://api.npmjs.org/downloads/point/last-week';
+const DOWNLOADS_URL = 'https://api.npmjs.org/downloads/range/last-week';
 
 /** Abbreviated packument: same fields, a fraction of the payload. */
 const REGISTRY_ACCEPT = 'application/vnd.npm.install-v1+json';
@@ -12,10 +12,13 @@ const REGISTRY_ACCEPT = 'application/vnd.npm.install-v1+json';
 /** Keeps the skeletons on screen long enough to be read as a state, not a flash. */
 const MINIMUM_LOADING_MS = 450;
 
+export type TDailyDownloads = { day: string; downloads: number };
+
 export type TSnapshot = {
   status: 'loading' | 'live' | 'offline';
   version: string | null;
   weeklyDownloads: number | null;
+  dailyDownloads: TDailyDownloads[] | null;
   updatedAt: string | null;
 };
 
@@ -25,7 +28,7 @@ type TPackument = {
   modified?: string;
 };
 
-type TDownloads = { downloads?: number };
+type TDownloads = { downloads?: TDailyDownloads[] };
 
 type TState = {
   snapshots: Record<string, TSnapshot>;
@@ -35,6 +38,7 @@ const loadingSnapshot: TSnapshot = {
   status: 'loading',
   version: null,
   weeklyDownloads: null,
+  dailyDownloads: null,
   updatedAt: null,
 };
 
@@ -44,6 +48,9 @@ const getSnapshotsFor = (packageNames: string[], snapshot: TSnapshot) =>
   Object.fromEntries(
     packageNames.map((packageName) => [packageName, snapshot]),
   );
+
+const getWeeklyDownloads = (dailyDownloads: TDailyDownloads[]) =>
+  dailyDownloads.reduce((total, { downloads }) => total + downloads, 0);
 
 const wait = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms));
 
@@ -62,10 +69,13 @@ const getSnapshot = async (packageName: string): Promise<TSnapshot> => {
     }).catch(() => null),
   ]);
 
+  const dailyDownloads = downloads?.downloads ?? null;
+
   return {
     status: 'live',
     version: packument['dist-tags']?.latest ?? null,
-    weeklyDownloads: downloads?.downloads ?? null,
+    weeklyDownloads: dailyDownloads && getWeeklyDownloads(dailyDownloads),
+    dailyDownloads,
     updatedAt: packument.modified ?? null,
   };
 };

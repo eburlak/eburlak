@@ -9,7 +9,7 @@ export type Package = {
 export const packages: Package[] = [
   {
     name: 'burlak',
-    version: '2.0.8',
+    version: '3.0.2',
     npm: 'https://www.npmjs.com/package/burlak',
     repo: 'https://github.com/eburlak/burlak',
     demo: 'https://eburlak.github.io/burlak',

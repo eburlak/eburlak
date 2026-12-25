@@ -118,9 +118,13 @@ const en = {
     cached: 'cached',
     reload: 'Reload package data from npm',
     weekly: 'weekly',
+    daily: 'installs by day',
+    chart: 'Installs by day over the last week',
     updated: 'updated',
     demo: 'Demo',
     source: 'Source',
+    copy: 'Copy {command}',
+    copied: 'Copied',
     empty: 'n/a',
     burlak:
       'My main personal project, maintained since 2018. My own dependency-free TypeScript package of utilities and charts that I carry from project to project. Written from scratch.\nCombined, radar, pie, doughnut and funnel charts - on a shared rendering core with one settings system.\nUtilities in the package for HTTP requests, dates, cookies, an event emitter, DOM and URL.',

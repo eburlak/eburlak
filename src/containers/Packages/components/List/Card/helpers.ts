@@ -5,6 +5,16 @@ const dateFormat = new Intl.DateTimeFormat('en-US', {
   year: 'numeric',
 });
 
+const dayFormat = new Intl.DateTimeFormat('en-US', {
+  day: 'numeric',
+  month: 'short',
+  timeZone: 'UTC',
+});
+
+export function getFormattedDay(day: string) {
+  return dayFormat.format(new Date(day));
+}
+
 export function getFormattedDownloads(weeklyDownloads: number) {
   return numberFormat.format(weeklyDownloads);
 }
