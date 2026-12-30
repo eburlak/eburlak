@@ -74,7 +74,7 @@ const Image = () =>
                 background: colors.online,
               }}
             />
-            {profile.company}
+            {messages.availability}
           </div>
         </div>
       </div>

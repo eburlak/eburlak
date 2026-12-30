@@ -16,7 +16,6 @@ const navItems = [
   { id: 'stack', href: '/#stack', label: 'stack' },
   { id: 'experience', href: '/#experience', label: 'experience' },
   { id: 'packages', href: '/#packages', label: 'packages' },
-  { id: 'projects', href: '/#projects', label: 'projects' },
 ];
 
 const navSectionIds = navItems.map((item) => item.id);

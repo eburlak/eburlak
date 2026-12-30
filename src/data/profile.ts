@@ -14,8 +14,6 @@ const email = 'eugeneburlak@yandex.ru';
 
 export const profile = {
   username: 'eburlak',
-  company: 'edna',
-  companyUrl: 'https://edna.ru',
   avatar: '/me.jpg',
   email,
   available: true,

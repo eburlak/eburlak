@@ -11,11 +11,11 @@ Russia · remote · hybrid: Simferopol, Moscow · UTC+3
 
 ## Summary
 
-Senior Frontend Developer with 12 years in commercial software development. My main stack is JavaScript/TypeScript, React and Redux, plus backend work in Node.js.
+Senior Frontend Developer with 12 years in commercial software development. My main stack is JavaScript/TypeScript, React and Redux, plus backend work in Node.js and PHP.
 
 - I take tasks from business requirements to release: I refine specs with the analyst, test decisions on a prototype and review code.
 - I build products from scratch and evolve large codebases: refactoring without pausing feature work, tests, performance.
-- I develop a component library used by several products.
+- I developed a component library used by several products.
 - I build high-load real-time data interfaces and visualisations: WebSocket, dashboards, exchange charts.
 - In Node.js I write userbots for messengers and work with message queues (Apache Pulsar).
 - I run technical interviews and mentor developers.
@@ -28,7 +28,7 @@ Looking for a full-time role, remote or hybrid.
 ## Experience
 
 ### edna - Senior Frontend Developer
-*March 2022 - present*
+*March 2022 - December 2026*
 
 B2B chat platform - an omnichannel contact centre, a SaaS for monitoring sales conversations.
 
@@ -59,17 +59,17 @@ Our team of three built an MVP of a sales conversation monitoring product in two
 
 **Task shaping**
 
-- Estimate tasks and take part in grooming, work through requirements with the analyst
-  and the team before a task enters the sprint
-- Shape the spec from the frontend side: clarify interface behaviour, states
+- Estimated tasks and took part in grooming, worked through requirements with the analyst
+  and the team before a task entered the sprint
+- Shaped the spec from the frontend side: clarified interface behaviour, states
   and edge cases missing from the original request
-- Write spikes for tasks with an unclear implementation, check the approach on a prototype
-  and then give an estimate and a work plan
+- Wrote spikes for tasks with an unclear implementation, checked the approach on a prototype
+  and then gave an estimate and a work plan
 
 **AI tools in development**
 
-- Configure AI agents for the project with rules, custom skills and MCP servers.
-  Use them for refactoring, code review and writing tests, and check every change before integrating it
+- Configured AI agents for the project with rules, custom skills and MCP servers.
+  Used them for refactoring, code review and writing tests, and checked every change before integrating it
 - Put together screen designs for main product features with AI agents (a prototype from the spec
   on design-system tokens, then the layout moved into Figma)
 - Sped up my development with AI agents: tasks that took about two days took roughly two hours. Automated merging dependency vulnerability reports.
@@ -86,8 +86,8 @@ Our team of three built an MVP of a sales conversation monitoring product in two
 **Internal component library**
 A shared library for four edna products, used by frontend developers from other teams. Teams build screens faster, and products share one style and one development standard.
 
-- Evolve the API of existing components, added several new ones
-- Review changes from developers of other teams
+- Evolved the API of existing components, added several new ones
+- Reviewed changes from developers of other teams
 
 **Hiring and mentoring**
 
@@ -132,14 +132,14 @@ Stack: JavaScript, Vue, jQuery, HTML, CSS, LESS, PHP, MySQL, WordPress
 ## Skills
 
 - **Languages:** TypeScript, JavaScript
-- **Backend:** Node.js, Express, Apache Pulsar, Redis
 - **Frontend:** React, Redux, Redux Toolkit, Next.js, styled-components, Sass/SCSS, Less
+- **Backend:** Node.js, NestJS, Express, PostgreSQL, MySQL, Redis, Apache Pulsar
 - **Data visualisation:** my own charting library, exchange charts and technical analysis, Canvas
 - **Testing:** Jest, @testing-library/react, Playwright
-- **Build and infrastructure:** Vite, Webpack, Docker, Nginx, Git
+- **Build and infrastructure:** Vite, Webpack, Docker, Nginx
 - **Cross-platform:** Electron, Cordova
 - **AI tools:** Claude Code, Codex, MCP, Ollama, RAG prototyping
-- **Tools:** Storybook, Figma, Swagger
+- **Tools:** Git, Storybook, Figma, Swagger
 
 ---
 

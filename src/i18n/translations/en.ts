@@ -1,13 +1,9 @@
 const en = {
-  common: {
-    at: 'at',
-  },
   nav: {
     about: 'About',
     stack: 'Stack',
     experience: 'Experience',
     packages: 'Packages',
-    projects: 'Projects',
     cv: 'CV',
     cvDownload: 'Download CV as PDF',
   },
@@ -17,7 +13,6 @@ const en = {
     stack: 'Stack',
     experience: 'Experience',
     packages: 'Packages',
-    projects: 'Projects',
     education: 'Education',
   },
   profile: {
@@ -29,23 +24,16 @@ const en = {
     availability: 'Open to new opportunities',
     verified: 'verified',
     about: [
-      'Senior Frontend Developer with {years, plural, one {# year} other {# years}} in commercial software development. My main stack is JavaScript/TypeScript, React and Redux, plus backend work in Node.js.',
+      'Senior Frontend Developer with {years, plural, one {# year} other {# years}} in commercial software development. My main stack is JavaScript/TypeScript, React and Redux, plus backend work in Node.js and PHP.',
     ],
     competencies: [
       'I take tasks from business requirements to release: I refine specs with the analyst, test decisions on a prototype and review code.',
       'I build products from scratch and evolve large codebases: refactoring without pausing feature work, tests, performance.',
-      'I develop a component library used by several products.',
+      'I developed a component library used by several products.',
       'I build high-load real-time data interfaces and visualisations: WebSocket, dashboards, exchange charts.',
       'In Node.js I write userbots for messengers and work with message queues (Apache Pulsar).',
       'I run technical interviews and mentor developers.',
       'I work with AI agents tailored to the project through rules, skills and MCP.',
-    ],
-  },
-  projects: {
-    items: [
-      'With AI agents, I built a RAG service on Ollama: vector search over uploaded documents, a REST API for document queries and answers based on the matching passages.',
-      'My job-search bot aggregates vacancies from more than 10 job boards, uses a local LLM on Ollama to rate how well each matches my resume, writes cover letters and sends notifications to Telegram and email.',
-      'I maintain <nextStarter>my own Next.js starter</nextStarter> as the starting point for new projects.',
     ],
   },
   stack: {
@@ -59,7 +47,6 @@ const en = {
     ai: 'AI tools',
   },
   experience: {
-    present: 'Present',
     remote: 'Remote',
     edna: {
       title: 'Senior Frontend Developer',
@@ -83,7 +70,7 @@ const en = {
         'I put together screen designs for main product features with AI agents (a prototype from the spec on design-system tokens, then the layout moved into Figma).',
         'Sped up my development with AI agents: tasks that took about two days took roughly two hours. Automated merging dependency vulnerability reports.',
         'I explored approaches for a customer chat assistant and built a RAG prototype with an AI agent in Node.js and TypeScript using bge-m3 embeddings, PostgreSQL with pgvector and DeepSeek responses. I tested document upload and grounded answers, and assessed prompt injection risks and the limits of PDF text extraction.',
-        'I take part in estimation and grooming, work through requirements with the analyst and the team before a task enters the sprint, shape the spec from the frontend side and write spikes where the implementation is not obvious.',
+        'I took part in estimation and grooming, worked through requirements with the analyst and the team before a task entered the sprint, shaped the spec from the frontend side and wrote spikes where the implementation was not obvious.',
       ],
     },
     sobix: {

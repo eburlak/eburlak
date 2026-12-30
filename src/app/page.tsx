@@ -6,7 +6,6 @@ import Education from '@/containers/Education';
 import Experience from '@/containers/Experience';
 import Profile from '@/containers/Profile';
 import Packages from '@/containers/Packages';
-import Projects from '@/containers/Projects';
 import Socials from '@/containers/Socials';
 import Stack from '@/containers/Stack';
 
@@ -33,7 +32,6 @@ export default async function Home() {
       <Stack />
       <Experience />
       <Packages />
-      <Projects />
       <Education />
     </Container>
   );

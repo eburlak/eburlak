@@ -13,7 +13,6 @@ import * as S from './style';
 
 const Profile = () => {
   const t = useTranslations('profile');
-  const tCommon = useTranslations('common');
 
   return (
     <S.Wrapper>
@@ -34,9 +33,7 @@ const Profile = () => {
           <Icon as={VerifiedIcon} aria-label={t('verified')} />
         </S.Name>
 
-        <S.JobTitle>
-          {t('jobTitle')} {tCommon('at')} <strong>{profile.company}</strong>
-        </S.JobTitle>
+        <S.JobTitle>{t('jobTitle')}</S.JobTitle>
 
         <S.Location>
           <Icon as={LocationIcon} />

@@ -15,7 +15,7 @@
 
 </div>
 
-## Now
+## What I do
 
 - 💼 Building product frontends in React and TypeScript
 - 🔌 Integrating messengers into products: Node.js bots, reverse-engineered WebSocket protocols
@@ -24,7 +24,7 @@
 ## Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,redux,nextjs,styledcomponents,sass,less&theme=dark" alt="Languages and frontend" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,redux,nextjs,styledcomponents,sass,less,nodejs,nestjs,postgres,mysql&theme=dark" alt="Languages, frontend and backend" />
   <br />
   <img src="https://skillicons.dev/icons?i=jest,vite,webpack,docker,git,electron,figma&theme=dark" alt="Testing, build and tools" />
 </p>

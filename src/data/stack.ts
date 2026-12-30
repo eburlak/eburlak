@@ -10,9 +10,12 @@ import JavascriptIcon from '@/assets/icons/javascript.svg';
 import JestIcon from '@/assets/icons/jest.svg';
 import LessIcon from '@/assets/icons/less.svg';
 import McpIcon from '@/assets/icons/mcp.svg';
+import MysqlIcon from '@/assets/icons/mysql.svg';
+import NestjsIcon from '@/assets/icons/nestjs.svg';
 import NextjsIcon from '@/assets/icons/nextjs.svg';
 import NginxIcon from '@/assets/icons/nginx.svg';
 import PlaywrightIcon from '@/assets/icons/playwright.svg';
+import PostgresqlIcon from '@/assets/icons/postgresql.svg';
 import PulsarIcon from '@/assets/icons/pulsar.svg';
 import NodejsIcon from '@/assets/icons/nodejs.svg';
 import OllamaIcon from '@/assets/icons/ollama.svg';
@@ -61,34 +64,6 @@ export const stack: StackGroup[] = [
     ],
   },
   {
-    key: 'backend',
-    items: [
-      {
-        name: 'Node.js',
-        icon: NodejsIcon,
-        href: 'https://nodejs.org',
-        brand: '#5fa04e',
-      },
-      {
-        name: 'Express',
-        icon: ExpressIcon,
-        href: 'https://expressjs.com',
-      },
-      {
-        name: 'Apache Pulsar',
-        icon: PulsarIcon,
-        href: 'https://pulsar.apache.org',
-        brand: '#188fff',
-      },
-      {
-        name: 'Redis',
-        icon: RedisIcon,
-        href: 'https://redis.io',
-        brand: '#ff4438',
-      },
-    ],
-  },
-  {
     key: 'frontend',
     items: [
       {
@@ -127,6 +102,52 @@ export const stack: StackGroup[] = [
         icon: LessIcon,
         href: 'https://lesscss.org',
         brand: '#1d365d',
+      },
+    ],
+  },
+  {
+    key: 'backend',
+    items: [
+      {
+        name: 'Node.js',
+        icon: NodejsIcon,
+        href: 'https://nodejs.org',
+        brand: '#5fa04e',
+      },
+      {
+        name: 'NestJS',
+        icon: NestjsIcon,
+        href: 'https://nestjs.com',
+        brand: '#e0234e',
+      },
+      {
+        name: 'Express',
+        icon: ExpressIcon,
+        href: 'https://expressjs.com',
+      },
+      {
+        name: 'PostgreSQL',
+        icon: PostgresqlIcon,
+        href: 'https://www.postgresql.org',
+        brand: '#4169e1',
+      },
+      {
+        name: 'MySQL',
+        icon: MysqlIcon,
+        href: 'https://www.mysql.com',
+        brand: '#4479a1',
+      },
+      {
+        name: 'Apache Pulsar',
+        icon: PulsarIcon,
+        href: 'https://pulsar.apache.org',
+        brand: '#188fff',
+      },
+      {
+        name: 'Redis',
+        icon: RedisIcon,
+        href: 'https://redis.io',
+        brand: '#ff4438',
       },
     ],
   },
@@ -180,12 +201,6 @@ export const stack: StackGroup[] = [
         href: 'https://nginx.org',
         brand: '#009639',
       },
-      {
-        name: 'Git',
-        icon: GitIcon,
-        href: 'https://git-scm.com',
-        brand: '#f03c2e',
-      },
     ],
   },
   {
@@ -208,6 +223,12 @@ export const stack: StackGroup[] = [
   {
     key: 'tools',
     items: [
+      {
+        name: 'Git',
+        icon: GitIcon,
+        href: 'https://git-scm.com',
+        brand: '#f03c2e',
+      },
       {
         name: 'Storybook',
         icon: StorybookIcon,

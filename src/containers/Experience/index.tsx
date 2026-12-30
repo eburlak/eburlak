@@ -44,8 +44,7 @@ const Experience = () => {
                       {tExperience(`${position.key}.title`)}
                     </S.PositionTitle>
                     <S.Meta>
-                      {position.start} -{' '}
-                      {position.end ?? tExperience('present')}
+                      {position.start} - {position.end}
                     </S.Meta>
                   </S.PositionHeader>
 

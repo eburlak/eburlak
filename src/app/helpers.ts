@@ -36,11 +36,6 @@ export const getProfileJsonLd = async () => {
       url: SITE_URL,
       image: new URL(profile.avatar, SITE_URL).toString(),
       email: `mailto:${profile.email}`,
-      worksFor: {
-        '@type': 'Organization',
-        name: profile.company,
-        url: profile.companyUrl,
-      },
       alumniOf: education.map((item) => ({
         '@type': 'CollegeOrUniversity',
         name: tEducation(`${item.key}.school`),

@@ -1,9 +1,7 @@
-import { getYearsSince } from '@/utils/date';
-
 export type ExperiencePosition = {
   key: string;
   start: string;
-  end?: string;
+  end: string;
   skills?: string[];
 };
 
@@ -25,6 +23,7 @@ export const experiences: Experience[] = [
       {
         key: 'edna',
         start: '2022',
+        end: '2026',
         skills: [
           'TypeScript',
           'React',
@@ -70,14 +69,13 @@ export const experiences: Experience[] = [
   },
 ];
 
-const getCareerStart = () => {
-  const [firstCompany] = experiences.slice(-1);
-  const [firstPosition] = firstCompany.positions.slice(-1);
+export const getExperienceYears = () => {
+  const positions = experiences.flatMap((experience) => experience.positions);
+  const [latestPosition] = positions;
+  const [firstPosition] = positions.slice(-1);
 
-  return firstPosition.start;
+  return Number(latestPosition.end) - Number(firstPosition.start);
 };
-
-export const getExperienceYears = () => getYearsSince(getCareerStart());
 
 export type Education = {
   key: string;
